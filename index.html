@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Olha Chuhui | Senior Automation QA Engineer</title>
+    <meta name="claude:search" content="Portfolio of Olha Chuhui, a senior automation QA engineer. Shows key metrics, filterable case studies on Playwright, TypeScript, API testing and migrations, a skills grid, an experience timeline and contact links. Light and dark themes. Similar to a developer CV site.">
+    <style>
+        :root{
+            --bg:#f6f5f1;--surface:#fff;--ink:#16181d;--muted:#5d6470;--line:#e3e1d9;--accent:#0b7a63;--accent-ink:#fff;--chip:#e9f3ef;
+            box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+        }
+        @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101214;--surface:#181b1f;--ink:#eceae4;--muted:#9aa1ab;--line:#2a2e34;--accent:#4fd1b0;--accent-ink:#06231c;--chip:#1c2a26}}
+        :root[data-theme="dark"]{--bg:#101214;--surface:#181b1f;--ink:#eceae4;--muted:#9aa1ab;--line:#2a2e34;--accent:#4fd1b0;--accent-ink:#06231c;--chip:#1c2a26}
+        html{scroll-padding-top:env(safe-area-inset-top,0px);color-scheme:light dark}
+        *,*::before,*::after{box-sizing:border-box}
+        body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+        a{color:var(--accent)}
+        .wrap{max-width:920px;margin:0 auto;padding:0 20px}
+        header.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+        header.top nav{display:flex;gap:16px;font-size:14px}
+        header.top nav a{color:var(--muted);text-decoration:none}
+        header.top nav a:hover{color:var(--ink)}
+        button.theme{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer;font-size:13px}
+        .hero{padding:44px 0 28px}
+        .eyebrow{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600}
+        h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:10px 0 16px}
+        .lead{font-size:1.1rem;color:var(--muted);max-width:640px;margin:0 0 22px}
+        .cta{display:flex;flex-wrap:wrap;gap:10px}
+        .btn{display:inline-block;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:600;border:1px solid var(--line);color:var(--ink)}
+        .btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+        .badge{display:inline-flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);margin-top:18px}
+        .dot{width:9px;height:9px;border-radius:50%;background:var(--accent)}
+        .metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:26px 0 8px}
+        .metric{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
+        .metric b{display:block;font-size:1.8rem;line-height:1.1}
+        .metric span{font-size:14px;color:var(--muted)}
+        section{padding:34px 0}
+        h2{font-size:1.5rem;margin:0 0 6px}
+        .sub{color:var(--muted);margin:0 0 18px}
+        .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+        .chip{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:5px 12px;border-radius:999px;font-size:13px;cursor:pointer}
+        .chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+        .case{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+        .case summary{list-style:none;cursor:pointer;padding:18px;display:flex;flex-direction:column;gap:8px}
+        .case summary::-webkit-details-marker{display:none}
+        .case h3{margin:0;font-size:1.1rem}
+        .case .win{color:var(--accent);font-weight:600;font-size:.95rem}
+        .tags{display:flex;flex-wrap:wrap;gap:6px}
+        .tag{background:var(--chip);color:var(--ink);border-radius:6px;padding:2px 8px;font-size:12px}
+        .body{padding:0 18px 18px;display:grid;gap:12px;border-top:1px solid var(--line);padding-top:16px}
+        .body h4{margin:0;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+        .body p,.body ul{margin:2px 0 0}
+        .body ul{padding-left:18px}
+        .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+        .skill{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
+        .skill h3{margin:0 0 8px;font-size:1rem}
+        .ph{background:color-mix(in srgb,var(--accent) 14%,transparent);border-radius:4px;padding:0 4px}
+        footer{padding:30px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+        .tracks{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+        .track{display:flex;flex-direction:column;gap:4px;position:relative;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 16px 18px;text-decoration:none;color:var(--ink)}
+        .track b{font-size:1.9rem;line-height:1.1;color:var(--accent)}
+        .track span{color:var(--muted);font-size:15px;padding-right:22px}
+        .track::after{content:"→";position:absolute;right:16px;bottom:14px;color:var(--accent)}
+        .track:hover,.track:focus-visible{border-color:var(--accent)}
+        .job{display:grid;grid-template-columns:150px 1fr;gap:4px 16px;padding:12px 0;border-top:1px solid var(--line)}
+        .job .d{color:var(--muted);font-size:14px}
+        .job b{display:block}
+        @media (max-width:560px){.job{grid-template-columns:1fr}}
+        .sr{position:absolute;left:-9999px}
+        @media print{header.top nav,.theme,.filters,.cta{display:none}.case .body{display:grid}}
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <header class="top">
+        <strong id="brand"></strong>
+        <nav aria-label="Sections">
+            <a href="#track">Track record</a><a href="#cases">Case studies</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+<!--            <button class="theme" id="theme" type="button" aria-label="Toggle theme">Theme</button>-->
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero">
+            <div class="eyebrow" id="role"></div>
+            <h1 id="headline"></h1>
+            <p class="lead" id="pitch"></p>
+            <div class="cta">
+                <a class="btn primary" id="mailBtn" href="#contact">Get in touch</a>
+                <a class="btn" href="#cases">See case studies</a>
+                <a class="btn" href="https://github.com/osechka333">Github</a>
+                <a class="btn" id="cvBtn" href="Olha_Chuhui_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+            </div>
+            <div class="badge"><span class="dot"></span><span id="avail"></span></div>
+        </div>
+
+        <section id="track">
+            <h2>Track record</h2>
+            <p class="sub">Results taken from my CV. Tap a card to open the related case study or section.</p>
+            <div class="tracks" id="trackList"></div>
+        </section>
+
+        <section id="cases">
+            <h2>Selected case studies</h2>
+            <p class="sub">Tap a card to read the problem, the approach and the outcome.</p>
+            <div class="filters" id="filters" role="group" aria-label="Filter case studies"></div>
+            <div id="caseList"></div>
+        </section>
+
+        <section id="skills">
+            <h2>Toolbox</h2>
+            <p class="sub">What I reach for, grouped by purpose.</p>
+            <div class="skills" id="skillGrid"></div>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+            <p class="sub">Eight-plus products across ticketing, fintech, healthcare and billing.</p>
+            <div id="expList"></div>
+            <h3 class="eh">Education &amp; certifications</h3>
+            <div class="tags" id="eduList"></div>
+            <h3 class="eh">Languages</h3>
+            <p class="sub" id="langs"></p>
+        </section>
+
+        <section id="contact">
+            <h2>Available for contract work. Let's talk</h2>
+            <p class="sub" id="contactText"></p>
+            <div class="cta" id="links"></div>
+        </section>
+    </main>
+
+    <footer>© <span id="year"></span> <span id="footName"></span>. Last updated <span id="updated"></span>.</footer>
+</div>
+
+<script>
+    /* ===== EDIT ONLY THIS BLOCK. Anything wrapped in [brackets] is a placeholder. ====== */
+    const P = {
+        name: "Olha Chuhui",
+        role: "Senior automation QA engineer",
+        headline: "AI-Powered Testing. Reliable automation for business-critical workflows",
+        pitch: "ISTQB-certified, 12+ years in software quality and 10+ in test automation. Build automation from scratch, design UI and API frameworks, plan testing around business risk, and keep suites stable in CI/CD across fintech, ticketing, healthcare and billing products.",
+        available: "Ukraine · working remotely with European and US teams",
+        updated: "December 2026",
+        track: [
+            { n: "4 days → ½ day", t: "regression effort, cut through targeted automation", to: "regression" },
+            { n: "80%", t: "fewer escaped defects, and a unified QA process", to: "cases" },
+            { n: "~10,000", t: "automated tests across 12+ projects built or contributed to", to: "cases" },
+            { n: "3", t: "Old frameworks migrations (Protractor), with tests running in CI/CD", to: "migration" },
+            { n: "up to 10", t: "engineers coordinated while staying hands-on", to: "experience" },
+            { n: "6", t: "AI assistants built into test development and root-cause investigation", to: "ticketing" },
+            { n: "50%", t: "less UI test execution time, and no flaky tests", to: "cases" },
+            { n: "~3,000", t: "automated tests in CI/CD, up from no QA", to: "cases" },
+            { n: "3,600", t: "UI and API tests in CI, with a test strategy for a new team", to: "cases" },
+            { n: "500+", t: "visual tests across 2 projects", to: "cases" },
+            { n: "12+", t: "years in QA, 10+ of them in test automation", to: "experience" },
+        ],
+        cases: [
+            {
+                id: "ticketing", tags: ["Playwright", "TypeScript", "API", "AI-assisted"],
+                title: "Build Quality Assurance from scratch for German ticketing e-commerce platform",
+                win: "UI and API automation on workflows covered main CRM system, payment solutions, admin and support systems",
+                problem: "A ticketing platform with third-party integrations and payment solutions has many failure points, and not every feature deserves the same testing depth.",
+                steps: [
+                    "Built and maintain UI and API automation in TypeScript and Playwright, with both mocked data and real APIs.",
+                    "Plan testing by feature complexity, business impact, affected functionality and release risk.",
+                    "Clarify requirements and acceptance criteria with stakeholders, then design scenarios for business logic, integration points and edge cases.",
+                    "Use AI-assisted workflows to speed up test development and to investigate frontend behavior and API responses when hunting root causes. Include keyboard-navigation accessibility checks."
+                ],
+                result: "Critical business workflows are covered by exploratory, functional, regression, API and automated testing.",
+                link: "Current role (AXS Germany / White label eCommerce GmbH)."
+            },
+            {
+                id: "regression", tags: ["Playwright", "Risk-based", "CI/CD"],
+                title: "Cutting regression effort with targeted automation",
+                win: "Regression effort down from about 4 days to half a day",
+                problem: "Release regression was largely manual and took roughly 4 days, which slowed delivery and left less time for exploratory testing.",
+                steps: [
+                    "Identified the highest-value regression paths from business impact and release risk.",
+                    "Automated them as UI and API checks and improved the stability of the existing automation.",
+                    "Kept manual and exploratory time for new and high-risk functionality."
+                ],
+                result: "Regression effort reduced from about 4 days to about half a day.",
+                link: "Commercial project: details available on request."
+            },
+            {
+                id: "soulticket", tags: ["Playwright", "TypeScript", "Risk-based", "AI-assisted"],
+                title: "Demo project: risk-based Playwright suite for a ticket shop",
+                win: "Every test traces to a requirement and a priority",
+                problem: "Without priorities, a smoke run grows without direction and nobody can say what is actually covered.",
+                steps: [
+                    "Wrote user stories with numbered acceptance criteria and risk tables, giving each criterion a p0, p1 or p2 priority.",
+                    "Built page objects and a fixture that fails tests on uncaught JS errors, console errors or first-party 4xx/5xx responses.",
+                    "Added a traceability script that fails when a criterion has no spec, a spec has no story, or priorities differ.",
+                    "Split runs into desktop, mobile (p0 only) and browser-free HTTP projects, with a Markdown summary for CI."
+                ],
+                result: "Smoke is the @p0 tag, coverage gaps show in one command, and locator drift is reported before it breaks a test.",
+                link: "Personal demo project: code available on request."
+            },
+            {
+                id: "brokerage", tags: ["Playwright", "Mobile", "API", "TypeScript"],
+                title: "Web and mobile testing for a North American investment platform",
+                win: "Functional, API and mobile coverage of complex financial workflows",
+                problem: "A US and Canadian online brokerage needed dependable checks across web and mobile for workflows where mistakes are expensive.",
+                steps: [
+                    "Developed UI and API automation in TypeScript with Playwright and Protractor.",
+                    "Tested mobile apps with Appium and BrowserStack.",
+                    "Investigated frontend issues in Angular, TypeScript and NgRx, and used AWS, Grafana and Datadog to support troubleshooting.",
+                    "Worked with product and engineering on functional, regression, integration and exploratory testing."
+                ],
+                result: "Regression and integration quality of the web and mobile platform supported by maintained automation and observability-driven investigation.",
+                link: "Commercial project (N-iX): details available on request."
+            },
+            {
+                id: "integrations", tags: ["API", "Integration", "JavaScript"],
+                title: "Integration-heavy products: auth, databases, billing and banks",
+                win: "From billing and banking integrations to OpenID Connect issues",
+                problem: "Products that depend on authentication, databases and external services fail in places a UI test never sees.",
+                steps: [
+                    "Tested REST, SOAP and GraphQL APIs with Postman, Swagger, SoapUI and ReadyAPI.",
+                    "Investigated OpenID Connect and MS SQL issues, and validated backend data directly.",
+                    "Tested integrations with banking services and traced production and customer-reported issues to root causes using Kibana.",
+                    "Automated with JavaScript, TypeScript, Cypress, Puppeteer, Protractor and, earlier, .NET with C#."
+                ],
+                result: "Defects found at the API, data and integration layers, not only in the browser.",
+                link: "Twinfield / Wolters Kluwer, MAXPAY, Ciklum."
+            },
+            {
+                id: "migration", tags: ["Playwright", "Migration", "TypeScript", "CI/CD"],
+                title: "Moving legacy Protractor suites to Playwright (three times)",
+                win: "Three completed migrations, E2E integrated into CI/CD",
+                problem: "Protractor is end-of-life, so teams with large E2E suites needed a path to a maintained tool without losing regression coverage.",
+                steps: [
+                    "Contributed to the migration of legacy automation from Protractor to Playwright on a brokerage platform, and repeated the approach on other products.",
+                    "Kept projects running on mocked test data and on real APIs, so UI checks stayed fast while integration paths were still covered.",
+                    "Added unit tests with Jest where logic could be checked below the UI.",
+                    "Wired the migrated E2E suites into the CI/CD pipelines."
+                ],
+                result: "Three Protractor-to-Playwright migrations delivered, with E2E automation running in CI/CD.",
+                link: "Commercial projects: details available on request."
+            },
+        ],
+        skills: [
+            { h: "Automation", items: ["Playwright (UI & API)", "TypeScript", "JavaScript", "Cypress", "Puppeteer", "Selenium", "Protractor", "Jest", "Mocha"] },
+            { h: "Playwright tooling & BDD", items: ["Playwright CLI", "Trace Viewer", "codegen", "Cucumber", "Gherkin"] },
+            { h: "API & integration", items: ["REST", "GraphQL", "SOAP", "Postman", "Swagger", "SoapUI", "ReadyAPI", "Fiddler", "Kafka"] },
+            { h: "Strategy", items: ["Framework design", "Risk-based testing", "Exploratory", "Regression", "Integration", "Accessibility checks"] },
+            { h: "CI/CD & data", items: ["Jenkins", "Azure DevOps", "Docker", "Git", "AWS", "SQL / MS SQL", "NoSQL"] },
+            { h: "Observability & mobile", items: ["Grafana", "Kibana", "Datadog", "BrowserStack", "Appium"] },
+            { h: "AI-assisted engineering", items: ["Claude Code", "GitHub Copilot", "Gemini", "ChatGPT", "NotebookLM", "Perplexity"] },
+            { h: "Management", items: ["Jira", "Confluence", "Zephyr", "Leading QA teams of 3–5"] }
+        ],
+        experience: [
+            { d: "Apr 2025 – now", r: "Senior AQA Engineer", c: "AXS Germany / White label eCommerce GmbH", t: "Entertainment ticketing and payments" },
+            { d: "Dec 2021 – Feb 2025", r: "Senior AQA Engineer", c: "N-iX", t: "US and Canadian online brokerage, web and mobile" },
+            { d: "Feb 2020 – Nov 2021", r: "AQA Engineer", c: "Twinfield / Wolters Kluwer", t: "Complex business web application" },
+            { d: "Jun 2018 – Feb 2020", r: "QA Engineer", c: "Ciklum", t: "Healthcare web applications" },
+            { d: "Oct 2017 – Jun 2018", r: "QA / Support Engineer", c: "MAXPAY", t: "Billing workflows and banking integrations" },
+            { d: "Jun 2015 – Oct 2017", r: "QA Engineer / Technical Writer", c: "Jerasoft", t: "Web-based billing applications" }
+        ],
+        education: [
+            { d: "ISTQB Certified Tester (Foundation)" },
+            { d: "Claude Academy: Claude Code 101" },
+            { d: "Google AI Essentials" },
+            { d: "ICAgile Certified Professional" },
+            { d: "Hillel: Front-end Pro" },
+            { d: "Master Degree in Science: Linguistics, Igor Sikorsky Kyiv Polytechnic Institute" }
+        ],
+        languages: "Ukrainian (native), English (advanced), French (upper-intermediate), German (elementary)",
+        contactText: "Hiring for QA role or need help? Send me a note and I will reply with how I would approach it.",
+        links: [
+            { label: "Email", href: "mailto:oschuhui@gmail.com", text: "Email" },
+            { label: "LinkedIn", href: "https://www.linkedin.com/in/olchuhui/", text: "LinkedIn" },
+            { label: "Resume", href: "https://olhachuhui-04qa2qh.gamma.site", text: "Resume site" },
+            { label: "Github", href: "https://github.com/osechka333", text: "Github" },
+        ]
+    };
+    /* ===== END OF EDITABLE BLOCK ===== */
+
+    const $ = (id) => document.getElementById(id);
+    const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const mark = (s) => esc(s).replace(/\[[^\]]+\]/g, (m) => `<span class="ph">${m}</span>`);
+
+    $("brand").innerHTML = mark(P.name);
+    $("role").textContent = P.role;
+    $("headline").textContent = P.headline;
+    $("pitch").innerHTML = mark(P.pitch);
+    $("avail").textContent = P.available;
+    $("updated").textContent = P.updated;
+    $("year").textContent = new Date().getFullYear();
+    $("footName").innerHTML = mark(P.name);
+    $("contactText").textContent = P.contactText;
+    document.title = P.name + " | " + P.role.charAt(0).toUpperCase() + P.role.slice(1);
+
+    $("trackList").innerHTML = P.track.map((m) => `<a class="track" href="#${esc(m.to)}" data-to="${esc(m.to)}"><b>${mark(m.n)}</b><span>${mark(m.t)}</span></a>`).join("");
+    $("links").innerHTML = P.links.map((l, i) => `<a class="btn ${i === 0 ? "primary" : ""}" href="${esc(l.href)}">${mark(l.text)}</a>`).join("");
+    $("mailBtn").href = P.links[0].href;
+    $("skillGrid").innerHTML = P.skills.map((s) => `<div class="skill"><h3>${esc(s.h)}</h3><div class="tags">${s.items.map((i) => `<span class="tag">${esc(i)}</span>`).join("")}</div></div>`).join("");
+    $("expList").innerHTML = P.experience.map((j) => `<div class="job"><div class="d">${esc(j.d)}</div><div><b>${esc(j.r)}, ${esc(j.c)}</b><span class="sub">${esc(j.t)}</span></div></div>`).join("");
+    $("eduList").innerHTML = P.education.map((e) => `<span class="tag">${esc(e.d)}</span>`).join("");
+    $("langs").textContent = P.languages;
+
+    const allTags = [...new Set(P.cases.flatMap((c) => c.tags))];
+    let active = "All";
+    function renderCases() {
+        $("filters").innerHTML = ["All", ...allTags].map((t) => `<button type="button" class="chip" aria-pressed="${t === active}" data-t="${esc(t)}">${esc(t)}</button>`).join("");
+        $("caseList").innerHTML = P.cases.filter((c) => active === "All" || c.tags.includes(active)).map((c) => `
+    <details class="case" id="case-${esc(c.id)}">
+      <summary>
+        <h3>${mark(c.title)}</h3>
+        <div class="win">${mark(c.win)}</div>
+        <div class="tags">${c.tags.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>
+      </summary>
+      <div class="body">
+        <div><h4>Problem</h4><p>${mark(c.problem)}</p></div>
+        <div><h4>Approach</h4><ul>${c.steps.map((s) => `<li>${mark(s)}</li>`).join("")}</ul></div>
+        <div><h4>Result</h4><p>${mark(c.result)}</p></div>
+        <div><h4>Source</h4><p>${mark(c.link)}</p></div>
+      </div>
+    </details>`).join("");
+    }
+    $("filters").addEventListener("click", (e) => {
+        const b = e.target.closest("button[data-t]");
+        if (b) { active = b.dataset.t; renderCases(); }
+    });
+    renderCases();
+
+    $("trackList").addEventListener("click", (e) => {
+        const a = e.target.closest("a[data-to]");
+        if (!a || !document.getElementById("case-" + a.dataset.to)) return;
+        e.preventDefault();
+        active = "All";
+        renderCases();
+        const card = document.getElementById("case-" + a.dataset.to);
+        card.open = true;
+        card.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+
+    // $("theme").addEventListener("click", () => {
+    //     const root = document.documentElement;
+    //     const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    //     root.dataset.theme = dark ? "light" : "dark";
+    // });
+</script>
+</body>
+</html>
