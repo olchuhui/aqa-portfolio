@@ -3,6 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="icon" type="image/jpeg" href="favicon.png">
     <title>Olha Chuhui | Senior Automation QA Engineer</title>
     <meta name="claude:search" content="Portfolio of Olha Chuhui, a senior automation QA engineer. Shows key metrics, filterable case studies on Playwright, TypeScript, API testing and migrations, a skills grid, an experience timeline and contact links. Light and dark themes. Similar to a developer CV site.">
     <style>
@@ -21,8 +22,15 @@
         header.top nav{display:flex;gap:16px;font-size:14px}
         header.top nav a{color:var(--muted);text-decoration:none}
         header.top nav a:hover{color:var(--ink)}
+
         button.theme{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer;font-size:13px}
         .hero{padding:44px 0 28px}
+        .intro{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:40px;align-items:center}
+        .photo{width:100%;height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover}
+        @media (max-width:720px){
+            .intro{grid-template-columns:1fr;gap:0}
+            .photo{order:-1;width:180px;margin-bottom:18px}
+        }
         .eyebrow{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600}
         h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:10px 0 16px}
         .lead{font-size:1.1rem;color:var(--muted);max-width:640px;margin:0 0 22px}
@@ -83,13 +91,18 @@
 
     <main>
         <div class="hero">
-            <div class="eyebrow" id="role"></div>
-            <h1 id="headline"></h1>
-            <p class="lead" id="pitch"></p>
+            <div class="intro">
+                <div>
+                    <div class="eyebrow" id="role"></div>
+                    <h1 id="headline"></h1>
+                    <p class="lead" id="pitch"></p>
+                </div>
+                <img class="photo" src="profile_chuhui.jpeg" alt="Olha Chuhui" width="460" height="460">
+            </div>
             <div class="cta">
                 <a class="btn primary" id="mailBtn" href="#contact">Get in touch</a>
                 <a class="btn" href="#cases">See case studies</a>
-                <a class="btn" href="https://github.com/olchuhui">Github</a>
+                <a class="btn" href="https://github.com/osechka333">Github</a>
                 <a class="btn" id="cvBtn" href="Olha_Chuhui_CV.pdf" target="_blank" rel="noopener">Download CV</a>
             </div>
             <div class="badge"><span class="dot"></span><span id="avail"></span></div>
